@@ -6,7 +6,6 @@
 
 # Ignore Large Directories
 synapse_model/
-synapse_slm_export/
 llama.cpp/
 
 # Ignore Artifacts
